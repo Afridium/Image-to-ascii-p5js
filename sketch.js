@@ -1,8 +1,7 @@
 const density = 'Ñ@#W$9876543210?!abc;:+-=,._      ';
 let catto;
-const image = document.getElementById('image');
 function preload(){
-  catto = loadImage('dog2.jpg');
+  catto = loadImage('monalisa.jpg');
 }
 
 function setup() {
@@ -29,7 +28,6 @@ function draw() {
 
       noStroke();
       fill(255);
-      //square(i*w, j*h, w);
       const len = density.length;
       const charIndex = floor(map(avg, 0, 255, len, 0));
       text(density.charAt(charIndex), i*w+w/2, j*h+h/2);
